@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proftilers — Професійне укладання плитки та керамограніту</title>
+    <meta name="description" content="PROFTILERS — професійне укладання плитки та керамограніту в Кременчуці. Гарантія, точність, чистота на об'єкті.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <a href="#main" class="brand">
+            <img src="logo.png" alt="Proftilers logo" class="logo">
+            <span class="brand-name">PROFTILERS</span>
+        </a>
+        <nav class="menu">
+            <a href="#main" class="menu-link">Головне</a>
+            <a href="#about" class="menu-link">Про нас</a>
+            <a href="#vartist" class="menu-link">Вартість</a>
+            <a href="#contacts" class="menu-link">Контакти</a>
+        </nav>
+        <a href="tel:+380971391868" class="header-phone">+380 97 139 18 68</a>
+    </header>
+
+    <main>
+        <section id="main" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-inner">
+                <span class="hero-badge">Кременчук · Гарантія на всі роботи</span>
+                <h1 class="hero-title">Професійне укладання плитки та&nbsp;керамограніту</h1>
+                <p class="hero-text">Ідеальна точність, преміальні матеріали та гарантія якості на кожному об'єкті</p>
+                <div class="hero-buttons">
+                    <a href="#vartist" class="btn btn-gold">Розрахувати вартість</a>
+                    <a href="#about" class="btn btn-outline">Чому ми</a>
+                </div>
+            </div>
+            <ul class="hero-stats">
+                <li><strong>45°</strong><span>ідеальний запил кутів</span></li>
+                <li><strong>100%</strong><span>робота за договором</span></li>
+                <li><strong>0</strong><span>безладу на об'єкті</span></li>
+            </ul>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow">Про нас</span>
+                <h2>Укладання плитки — це мистецтво</h2>
+            </div>
+
+            <div class="about-intro reveal">
+                <p><strong>PROFTILERS</strong> — це команда професійних майстрів-плиточників, для яких укладання плитки та керамограніту є справжнім мистецтвом. Працюємо з матеріалами будь-якої складності: від класичної кераміки до великоформатних плит та мозаїки.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Бездоганна якість</h3>
+                    <p>Працюємо за договором і надаємо офіційну гарантію на всі виконані роботи.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">◢</div>
+                    <h3>Точність у деталях</h3>
+                    <p>Ідеальний запил кутів під 45°, приховані люки, душові піддони та епоксидна затирка.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">❖</div>
+                    <h3>Порядок на об'єкті</h3>
+                    <p>Цінуємо ваш час і простір: завжди залишаємо чистоту та здаємо об'єкт точно в строк.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="vartist" class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow">Калькулятор</span>
+                <h2>Розрахувати вартість</h2>
+                <p class="subtitle">Оберіть тип плитки, додаткові роботи та вкажіть площу в м²</p>
+            </div>
+
+            <div class="calc-box reveal">
+                <div class="calc-grid">
+                    <div class="calc-field">
+                        <label for="tileType">Тип укладання</label>
+                        <select id="tileType">
+                            <option value="850">Стандартна плитка (850 грн/м²)</option>
+                            <option value="1200">Великоформатний керамограніт (1200 грн/м²)</option>
+                            <option value="1500">Мозаїка або складна геометрія (1500 грн/м²)</option>
+                        </select>
+                    </div>
+                    <div class="calc-field">
+                        <label for="areaInput">Площа (м²)</label>
+                        <input type="number" id="areaInput" placeholder="Наприклад: 25" min="1" inputmode="decimal">
+                    </div>
+                </div>
+
+                <div class="calc-extras">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="angle45">
+                        <span>Запил кутів під 45° <em>(+350 грн/м.п.)</em></span>
+                    </label>
+                    <div class="angle-length" id="angleLengthWrap" hidden>
+                        <label for="angleLength">Довжина кутів, м.п.</label>
+                        <input type="number" id="angleLength" value="6" min="1" inputmode="decimal">
+                    </div>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="epoxy">
+                        <span>Епоксидна затирка <em>(+250 грн/м²)</em></span>
+                    </label>
+                </div>
+
+                <div class="calc-result">
+                    <span>Орієнтовна вартість робіт</span>
+                    <div id="totalPrice" class="price-number">0 грн</div>
+                    <small>Точну вартість визначимо після безкоштовного заміру</small>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow">Контакти</span>
+                <h2>Зв'яжіться з нами</h2>
+                <p class="subtitle">Безкоштовна консультація та розрахунок вартості робіт</p>
+            </div>
+
+            <div class="cards">
+                <article class="card contact-card reveal">
+                    <div class="card-icon">📞</div>
+                    <h3>Телефон</h3>
+                    <p><a href="tel:+380971391868" class="contact-link">+380 97 139 18 68</a></p>
+                    <span class="contact-note">Пн–Сб: з 08:00 до 20:30</span>
+                </article>
+
+                <article class="card contact-card reveal">
+                    <div class="card-icon">💬</div>
+                    <h3>Месенджери</h3>
+                    <div class="messenger-buttons">
+                        <a href="https://t.me/Proftilers" target="_blank" rel="noopener" class="btn btn-gold btn-small">Telegram</a>
+                        <a href="viber://chat?number=%2B380971391868" class="btn btn-light btn-small">Viber</a>
+                    </div>
+                </article>
+
+                <article class="card contact-card reveal">
+                    <div class="card-icon">📍</div>
+                    <h3>Локація</h3>
+                    <p class="contact-city">м. Кременчук</p>
+                    <span class="contact-note">Виїзд майстра на заміри</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 PROFTILERS — Професійне укладання плитки та керамограніту. Всі права захищені.</p>
+    </footer>
+
+    <script>
+        const $ = id => document.getElementById(id);
+
+        function calculateCost() {
+            const rate = Number($('tileType').value);
+            const area = Number($('areaInput').value);
+            const hasAngle = $('angle45').checked;
+            const hasEpoxy = $('epoxy').checked;
+            const angleLen = Number($('angleLength').value) || 0;
+
+            $('angleLengthWrap').hidden = !hasAngle;
+
+            if (!area || area <= 0) {
+                $('totalPrice').textContent = '0 грн';
+                return;
+            }
+
+            let total = rate * area;
+            if (hasEpoxy) total += 250 * area;
+            if (hasAngle) total += 350 * angleLen;
+
+            $('totalPrice').textContent = Math.round(total).toLocaleString('uk-UA') + ' грн';
+        }
+
+        ['tileType', 'areaInput', 'angle45', 'epoxy', 'angleLength'].forEach(id => {
+            $(id).addEventListener('input', calculateCost);
+            $(id).addEventListener('change', calculateCost);
+        });
+
+        // Плавна поява блоків при прокручуванні
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    </script>
+</body>
+</html>
