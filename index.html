@@ -85,7 +85,7 @@
                     <div class="calc-field">
                         <label for="tileType">Тип укладання</label>
                         <select id="tileType">
-                            <option value="850">Стандартна плитка (850 грн/м²)</option>
+                            <option value="950">Стандартна плитка (950 грн/м²)</option>
                             <option value="1200">Великоформатний керамограніт (1200 грн/м²)</option>
                             <option value="1500">Мозаїка або складна геометрія (1500 грн/м²)</option>
                         </select>
@@ -175,8 +175,8 @@
             }
 
             let total = rate * area;
-            if (hasEpoxy) total += 250 * area;
-            if (hasAngle) total += 350 * angleLen;
+            if (hasEpoxy) total += 500 * area;
+            if (hasAngle) total += 400 * angleLen;
 
             $('totalPrice').textContent = Math.round(total).toLocaleString('uk-UA') + ' грн';
         }
